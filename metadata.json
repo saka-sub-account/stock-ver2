@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Stock Manager_ver.2",
+  "description": "AI-powered rolling stock management. Seamlessly manages inventory, suggests recipes, and automates shopping lists for both daily life and emergencies.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
